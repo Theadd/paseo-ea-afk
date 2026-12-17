@@ -1,0 +1,4 @@
+# Gitignored files every worktree needs (copied by Paseo's built-in worktree-include plugin).
+# .scratch/ holds the spec and the ticket files; AGENTS.md holds the agent instructions.
+.scratch/
+AGENTS.md
