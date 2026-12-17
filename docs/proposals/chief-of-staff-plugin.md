@@ -256,6 +256,8 @@ always these two faces.
   no-match, check in error, wrong reference, stale premise) and tests a
   positive before believing a negative.
 - Never fixes anything. Findings go back as corrections for workers.
+- Adaptation source material: Kilo agents `code-reviewer.md` and
+  `code-skeptic.md`.
 
 ### 7.2 Face B — Acceptance failure-hunter (visual)
 
@@ -328,6 +330,9 @@ can create one through an **agent**:
   remain hard-scoped.
 - Paseo profiles cannot be created via the plugin SDK either — same
   pattern: an agent creates them.
+- Harness note: at the OpenCode agent-file level, tool restriction per
+  mode is expressible (edit / shell / subagent permissions); the real limit
+  remains Paseo's own per-provider tool catalog (section 8.1).
 
 ### 8.3 Skills layer
 
